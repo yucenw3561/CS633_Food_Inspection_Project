@@ -1,0 +1,16 @@
+# Data loading and analysis
+pandas
+numpy
+matplotlib
+
+# SQL Server connectivity
+pyodbc
+python-dotenv
+
+# Data mining
+mlxtend
+scikit-learn
+
+# Jupyter notebooks in VS Code
+ipython
+ipykernel
