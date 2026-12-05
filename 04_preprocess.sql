@@ -1,11 +1,5 @@
 /* 04_preprocess.sql
 Createdbo.food_inspections_clean from dbo.food_inspections_raw for data cleaning.
-Section 0A is read-only; 0B resets the derived clean table.
-To restart, run 0A and 0B again, then 1 through 8 in order.
-Do not run 0B on a shared database without coordinating with teammates.
-Each mutation section commits independently or rolls back on error.
-No inspection rows removed in Step 04. Restaurant filter is Step 05.
-Do not run the entire file unattended: review gates are manual.
 */
 
 -- ============================================================
