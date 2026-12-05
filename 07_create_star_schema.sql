@@ -1,10 +1,9 @@
-/* 07_create_star_schema.sql | SQL Server 2022
-   Run sections 0, 1, 2 in order. Section 1 is one atomic build.
+/* 07_create_star_schema.sql
    Five new tables; reuse restaurant_violations by Inspection ID.
-   Source tables remain unchanged. Rerun section 1 to rebuild.
+   Source tables remain unchanged.
    Restaurant identity is provisional: one row per valid license,
    latest inspection supplies descriptive fields. Unknown licenses
-   get NULL restaurant keys, never grouped as one restaurant. */
+   get NULL restaurant keys. */
 
 -- SECTION 0: Source validation.
 USE [ChicagoFoodInspections];
