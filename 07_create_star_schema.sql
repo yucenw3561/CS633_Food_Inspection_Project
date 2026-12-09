@@ -1,9 +1,13 @@
-/* 07_create_star_schema.sql
-   Five new tables; reuse restaurant_violations by Inspection ID.
-   Source tables remain unchanged.
-   Restaurant identity is provisional: one row per valid license,
-   latest inspection supplies descriptive fields. Unknown licenses
-   get NULL restaurant keys. */
+/* 
+07_create_star_schema.sql
+Run after 06_extract_violations.sql.
+Creates and validates a star schema consisting of an inspection fact table and supporting dimension tables to facilitate 
+multidimensional analysis and data mining.
+   
+Create five new tables; reuse restaurant_violations by Inspection ID. Source tables remain unchanged.
+Restaurant identity is provisional: one row per valid license, latest inspection supplies descriptive fields. 
+Unknown licenses get NULL restaurant keys. 
+*/
 
 -- SECTION 0: Source validation.
 USE [ChicagoFoodInspections];

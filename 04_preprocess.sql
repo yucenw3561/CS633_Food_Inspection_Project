@@ -1,4 +1,8 @@
-/* 04_preprocess.sql
+/* 
+04_preprocess.sql
+Run after 03_import_staging.py.
+Cleans and standardizes the inspection data, including missing values, text formatting, inconsistent city names, 
+data types, and unidentified license numbers while preserving the original records.
 Createdbo.food_inspections_clean from dbo.food_inspections_raw for data cleaning.
 */
 

@@ -1,5 +1,8 @@
 /*
 06_extract_violations.sql
+Run after 05_restaurant_filter.sql.
+Extracts individual violation codes, descriptions, and comments from the combined violation text to support violation-level 
+analysis.
 Source: dbo.restaurant_inspections_clean
 Target: dbo.restaurant_violations, one row per recorded violation occurrence.
 */

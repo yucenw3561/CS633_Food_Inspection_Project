@@ -1,4 +1,6 @@
 -- 02_create_staging.sql 
+-- Run after 01_profile.ipynb
+-- Creates the SQL Server database and staging table to store the original inspection records before preprocessing.
 USE [master];
 GO
 IF DB_ID(N'ChicagoFoodInspections') IS NULL
