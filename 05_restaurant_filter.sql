@@ -1,5 +1,8 @@
 /*
-05_restaurant_filter.sql — Chicago Food Inspections (2019–2025)
+05_restaurant_filter.sql
+Run after 04_preprocess.sql.
+Filters the cleaned dataset to include only restaurant inspections, establishing the target population for the data mining 
+analysis.
 Objective: create dbo.restaurant_inspections_clean from dbo.food_inspections_clean.
 */
 

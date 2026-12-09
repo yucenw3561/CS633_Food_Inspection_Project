@@ -1,3 +1,6 @@
+# 00_load_data.py
+# This file downloads the original Chicago Food Inspections dataset and extracts inspection records from 2019 to 2025 
+# while preserving the original data.
 import argparse
 import json
 from datetime import datetime, timezone

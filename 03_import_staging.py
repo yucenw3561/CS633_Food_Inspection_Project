@@ -1,4 +1,6 @@
-"""Import the profiled CSV into SQL Server, preserving raw text values."""
+# 03_import_staging.py
+# Run after 02_create_staging.sql
+# Imports the 2019–2025 inspection dataset into the SQL Server staging table for further processing.
 import os
 from pathlib import Path
 import pandas as pd
