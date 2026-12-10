@@ -1,6 +1,7 @@
 /*
 05_restaurant_filter.sql
-Run after 04_preprocess.sql.
+Run after 04_preprocess.sql. Please wait until the script completes before proceeding.
+
 Filters the cleaned dataset to include only restaurant inspections, establishing the target population for the data mining 
 analysis.
 Objective: create dbo.restaurant_inspections_clean from dbo.food_inspections_clean.
@@ -151,4 +152,11 @@ SELECT TOP (10) [Inspection ID],[DBA Name],[License #],license_unidentified,[Res
 FROM dbo.restaurant_inspections_clean WHERE license_unidentified=1 ORDER BY [Inspection ID];
 -- Conclusion: verify examples of inclusion and exclusion; unidentified licenses remain.
 -- Step 06 will perform comprehensive validation. No further records removed.
+GO
+
+
+-- Script completion message
+PRINT '========================================';
+PRINT 'Script execution finished.';
+PRINT '========================================';
 GO

@@ -1,6 +1,7 @@
 /* 
 04_preprocess.sql
-Run after 03_import_staging.py.
+Run after 03_import_staging.py. Please wait until the script completes before proceeding.
+
 Cleans and standardizes the inspection data, including missing values, text formatting, inconsistent city names, 
 data types, and unidentified license numbers while preserving the original records.
 Createdbo.food_inspections_clean from dbo.food_inspections_raw for data cleaning.
@@ -860,4 +861,10 @@ SELECT TOP (10) r.[Inspection ID],LEFT(r.[Violations],350) AS raw_excerpt,LEFT(c
 SELECT COUNT_BIG(*) AS rows_retained,0 AS rows_removed FROM dbo.food_inspections_clean;
 -- Conclusion: review examples; 0 rows removed.
 
+GO
+
+-- Script completion message
+PRINT '========================================';
+PRINT 'Script execution finished.';
+PRINT '========================================';
 GO
