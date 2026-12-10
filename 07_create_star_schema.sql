@@ -1,6 +1,7 @@
 /* 
 07_create_star_schema.sql
-Run after 06_extract_violations.sql.
+Run after 06_extract_violations.sql. Please wait until the script completes before proceeding.
+
 Creates and validates a star schema consisting of an inspection fact table and supporting dimension tables to facilitate 
 multidimensional analysis and data mining.
    
@@ -189,4 +190,10 @@ FROM dbo.fact_inspection f JOIN dbo.restaurant_violations v ON f.[Inspection ID]
 LEFT JOIN dbo.dim_inspection_type t ON f.inspection_type_key=t.inspection_type_key
 ORDER BY f.[Inspection ID],v.violation_code;
 -- Conclusion: no source rows removed. Review counts and identity exceptions.
+GO
+
+-- Script completion message
+PRINT '========================================';
+PRINT 'Script execution finished.';
+PRINT '========================================';
 GO

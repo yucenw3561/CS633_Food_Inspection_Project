@@ -1,6 +1,7 @@
 /*
 06_extract_violations.sql
-Run after 05_restaurant_filter.sql.
+Run after 05_restaurant_filter.sql. Please wait until the script completes before proceeding.
+
 Extracts individual violation codes, descriptions, and comments from the combined violation text to support violation-level 
 analysis.
 Source: dbo.restaurant_inspections_clean
@@ -272,4 +273,10 @@ SELECT r.[Inspection ID],r.[Violations] AS original_clean_text,v.segment_ordinal
 FROM sample s JOIN dbo.restaurant_inspections_clean r ON r.[Inspection ID]=s.[Inspection ID]
 JOIN dbo.restaurant_violations v ON v.[Inspection ID]=s.[Inspection ID] ORDER BY r.[Inspection ID],v.segment_ordinal;
 -- Expected: split and published counts are the same; unresolved/missing/unexpected counts = 0.
+GO
+
+-- Script completion message
+PRINT '========================================';
+PRINT 'Script execution finished.';
+PRINT '========================================';
 GO
