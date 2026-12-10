@@ -1,6 +1,7 @@
 # CS633 — Chicago Food Inspections (2019–2025)
 
 **Team:** Clean Plate Club
+**Members:** Yucen Wang, Zi Fang, Joshua Hua
 
 This project compares food safety violations in routine (Canvass) and Complaint inspections using Apriori and groups restaurants by their historical inspection profiles using K-means.
 
